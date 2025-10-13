@@ -1,0 +1,479 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+}
+
+.navbar {
+    padding: 15px 0;
+    background-color: #fff;
+}
+
+.navbar-brand img {
+    height: 60px;
+}
+
+.navbar-nav .nav-link {
+    position: relative;
+    color: #0d6efd !important;
+    margin: 0 12px;
+    font-weight: 500;
+    text-transform: uppercase;
+    transition: color 0.3s ease;
+}
+
+.navbar-nav .nav-link::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background: #0edd1f;
+    transition: width 0.3s ease;
+}
+
+/* Hover Animation */
+.navbar-nav .nav-link:hover::before {
+    width: 100%;
+}
+
+/* Active (current page) underline always visible */
+.navbar-nav .nav-link.active::before {
+    width: 100%;
+}
+
+/* Active text color */
+.navbar-nav .nav-link.active {
+    color: #0d6efd !important;
+}
+
+/* Remove focus/outline */
+.navbar .nav-link:focus,
+.navbar .nav-link:active {
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+/* Dropdown caret */
+.navbar .dropdown-toggle::after {
+    border: none;
+}
+
+
+.banner-part {
+    position: relative;
+    height: 100vh;
+    width: 100%;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+/* Background Video */
+.banner-part video {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    min-width: 100%;
+    min-height: 100%;
+    transform: translate(-50%, -50%);
+    object-fit: cover;
+    z-index: -1;
+}
+
+/* Overlay for better text visibility */
+.banner-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(29, 28, 28, 0.63);
+    /* adjust opacity if needed */
+    z-index: 0;
+}
+
+/* Banner Content */
+.banner-content {
+    z-index: 2;
+    color: rgba(32, 32, 32, 0.938);
+    transform: translateY(-10px);
+    /* black text */
+}
+
+.banner-content h1 {
+    font-size: 3.6rem;
+    font-weight: 400;
+    font-family: "Poppins", sans-serif;
+    letter-spacing: 6px;
+    color: rgba(245, 242, 242, 0.945);
+}
+
+/* section-timeline */
+
+.timeline-video {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 10px;
+    /* optional */
+}
+
+/* journey-timeline */
+
+
+/* about-us-section */
+
+.about-section {
+    padding: 80px 20px;
+}
+
+.about-section h2 {
+    text-align: center;
+    font-size: 2.6rem;
+    margin-bottom: 50px;
+    font-weight: 400;
+    font-family: "Poppins", sans-serif;
+    letter-spacing: 6px;
+}
+
+.about-img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.about-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    font-size: 1.05rem;
+    line-height: 1.6;
+}
+
+/* Our-services-section */
+
+.our-services .service-icon {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background: #f2f2f2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    color: #0d6efd;
+    flex-shrink: 0;
+    transition: all 0.3s ease;
+}
+
+.our-services h2 {
+    font-size: 2.6rem;
+    margin-bottom: 50px;
+    font-weight: 400;
+    font-family: "Poppins", sans-serif;
+    letter-spacing: 6px;
+}
+
+.our-services .service-item:hover .service-icon {
+    background: #0d6efd;
+    color: #fff;
+}
+
+.service-item-text {
+    width: 400px;
+    text-align: justify;
+}
+
+/* Gallery-section */
+
+.our-gallery .gallery-frame {
+    background: #fff;
+    padding: 8px;
+    border: 6px solid #000;
+    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease;
+}
+
+.our-gallery h2 {
+    font-size: 2.6rem;
+    margin-bottom: 50px;
+    font-weight: 400;
+    font-family: "Poppins", sans-serif;
+    letter-spacing: 6px;
+}
+
+.our-gallery .gallery-frame:hover {
+    transform: translateY(-5px);
+}
+
+.our-gallery img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* footer-section */
+
+/* ===== UPPER FOOTER ===== */
+.upper-footer {
+    background: #fff;
+}
+
+.left-orange {
+    background-color: #f57c00;
+    color: #fff;
+}
+
+.left-orange .social-icons a {
+    color: #fff;
+    font-size: 18px;
+    display: inline-block;
+    transition: all 0.3s ease;
+}
+
+.left-orange .social-icons a:hover {
+    color: #000;
+}
+
+.footer-links a {
+    color: #333;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    display: block;
+    margin-bottom: 6px;
+}
+
+.footer-links a:hover {
+    color: #f57c00;
+    padding-left: 4px;
+}
+
+.btn-orange {
+    background-color: #f57c00;
+    color: #fff;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.btn-orange:hover {
+    background-color: #ef6c00;
+}
+
+/* ===== LOWER FOOTER ===== */
+.lower-footer {
+    background: #0d47a1;
+    color: #fff;
+    padding: 10px 0;
+    position: relative;
+}
+
+.footer-text {
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+/* Scroll-to-top Button */
+.scroll-top {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: #f57c00;
+    color: #fff;
+    border: none;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background 0.3s ease-in-out;
+}
+
+.scroll-top:hover {
+    background: #ef6c00;
+}
+
+.scroll-top i {
+    font-size: 16px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 991px) {
+    .left-orange {
+        padding: 30px 20px;
+    }
+
+    .right-white {
+        padding: 30px 20px;
+    }
+
+    .scroll-top {
+        right: 10px;
+    }
+}
+
+
+/* media-queries */
+
+@media screen and (max-width: 1199px) {}
+
+@media screen and (max-width: 991px) {
+    .timeline-video {
+        max-height: 550px;
+    }
+}
+
+@media screen and (max-width: 767px) {
+    /* .timeline::before {
+        left: 8px;
+      }
+
+      .timeline-item {
+        width: 100%;
+        padding-left: 2rem;
+        padding-right: 0;
+        margin: 2rem 0;
+      }
+
+      .timeline-item.left,
+      .timeline-item.right {
+        left: 0;
+        text-align: left;
+      }
+
+      .timeline-item.left .timeline-content,
+      .timeline-item.right .timeline-content {
+        margin: 0 0 0 2rem;
+      }
+
+      .timeline-item.left::after,
+      .timeline-item.right::after {
+        left: -0.6rem;
+        right: auto;
+      } */
+
+    .timeline-video {
+        max-height: 450px;
+    }
+
+    .banner-content h1 {
+        font-size: 2rem;
+        transform: translateY(50px);
+    }
+
+    .about-section {
+        padding: 50px 15px;
+    }
+
+    .about-section h2 {
+        margin-bottom: 30px;
+        font-size: 2rem;
+    }
+
+    .about-text {
+        margin-top: 20px;
+    }
+
+}
+
+@media screen and (max-width: 565px) {
+    /* .roadmap-item {
+        width: 180px;
+    }
+
+    .roadmap-icon {
+        width: 60px;
+        height: 60px;
+        font-size: 1.5rem;
+    } */
+
+    /* .roadmap-item {
+        width: 180px;
+    }
+
+    .roadmap-icon {
+        width: 60px;
+        height: 60px;
+        font-size: 1.5rem;
+    } */
+
+    /* .roadmap-item {
+        width: 180px;
+    }
+
+    .roadmap-icon {
+        width: 60px;
+        height: 60px;
+        font-size: 1.5rem;
+    } */
+
+    .banner-content h1 {
+        font-size: 1.5rem;
+    }
+
+    .timeline-video {
+        max-height: 380px;
+    }
+
+    .about-section h2 {
+        margin-bottom: 30px;
+        font-size: 1.9rem;
+    }
+}
+
+@media screen and (max-width: 400px) {
+    .banner-content h1 {
+        font-size: 2rem;
+        transform: translateY(50px);
+    }
+
+    .timeline-video {
+        max-height: 300px;
+    }
+
+    .about-section h2 {
+        margin-bottom: 30px;
+        font-size: 1.6rem;
+    }
+
+    .our-services h2 {
+        font-size: 1.6rem;
+    }
+
+    .our-gallery h2 {
+        font-size: 1.6rem;
+    }
+}
+
+@media screen and (max-width: 320px) {
+    .timeline-video {
+        max-height: 240px;
+    }
+
+    .about-section h2 {
+        margin-bottom: 30px;
+        font-size: 1.2rem;
+    }
+
+    .our-services h2 {
+        font-size: 1.6rem;
+    }
+
+    .our-gallery h2 {
+        font-size: 1.6rem;
+    }
+}

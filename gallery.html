@@ -1,0 +1,416 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="./gallery.css">
+    <title>Galleries</title>
+</head>
+
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg fixed-top">
+            <div class="container">
+                <a class="navbar-brand" href="./index.html">
+                    <img src="./images/nhit1.png" alt="nhit-logo">
+                </a>
+
+                <!-- Mobile toggle button -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Nav links -->
+                <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                    <ul class="navbar-nav">
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="./index.html">Home</a>
+                        </li>
+
+                        <!-- About dropdown -->
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="./who-we-are.html" id="aboutDropdown"
+                                role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                About
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="aboutDropdown">
+                                <li><a class="dropdown-item" href="./who-we-are.html">Who We Are</a></li>
+                                <li><a class="dropdown-item" href="#abt-section">Vision &amp; Mission</a></li>
+                                <li><a class="dropdown-item" href="#core-values">Core Values</a></li>
+                                <li><a class="dropdown-item" href="#">Leadership</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="./services.html">Services</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="./gallery.html">Gallery</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="./blog.html">Blog</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="./contact.html">Contact</a>
+                        </li>
+
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <section class="banner-section d-flex align-items-center justify-content-center text-center">
+            <h1 class="banner-heading text-white">Gallery</h1>
+        </section>
+    </header>
+    <main>
+        <section class="our-gallery py-5" id="gallery">
+            <div class="container">
+                <div data-aos="zoom-in" data-aos-duration="2000">
+                    <h2 class="text-center mb-5">Our Gallery</h2>
+                </div>
+
+                <div class="gallery-grid">
+                    <div class="gallery-item tall">
+                        <img src="./images/road-6473967_1280.jpg" alt="Gallery 1" class="gallery-img" data-index="0" />
+                    </div>
+                    <div class="gallery-item wide">
+                        <img src="./images/death-valley-3133502_1280.jpg" alt="Gallery 2" class="gallery-img"
+                            data-index="1" />
+                    </div>
+                    <div class="gallery-item">
+                        <img src="./images/dirt-road-1845933_1280.jpg" alt="Gallery 3" class="gallery-img"
+                            data-index="2" />
+                    </div>
+                    <div class="gallery-item">
+                        <img src="./images/road-7504719_1280.jpg" alt="Gallery 4" class="gallery-img" data-index="3" />
+                    </div>
+                    <div class="gallery-item tall">
+                        <img src="./images/empty-road-with-vegetation.jpg" alt="Gallery 5" class="gallery-img"
+                            data-index="4" />
+                    </div>
+                    <div class="gallery-item">
+                        <img src="./images/wind-power-station-field-rural-landscape-sustainable-energy.jpg"
+                            alt="Gallery 6" class="gallery-img" data-index="5" />
+                    </div>
+                    <div class="gallery-item wide">
+                        <img src="./images/road-russian-forest (1).jpg" alt="Gallery 7" class="gallery-img"
+                            data-index="6" />
+                    </div>
+                    <div class="gallery-item">
+                        <img src="./images/road-with-vanishing-point.jpg" alt="Gallery 8" class="gallery-img"
+                            data-index="7" />
+                    </div>
+                    <div class="gallery-item">
+                        <img src="./images/landscape-road-tree-countryside-beautiful.jpg" alt="Gallery 8"
+                            class="gallery-img" data-index="0" />
+                    </div>
+                    <div class="gallery-item">
+                        <img src="./images/beautiful-shot-highway-dust-storm-namibia.jpg" alt="Gallery 9"
+                            class="gallery-img" data-index="0" />
+                    </div>
+                    <div class="gallery-item wide">
+                        <img src="./images/beautiful-frosty-morning-summer-hills-with-forest.jpg" alt="Gallery 10"
+                            class="gallery-img" data-index="0" />
+                    </div>
+                </div>
+
+                <!-- Lightbox Modal -->
+                <div id="galleryModal" class="modal fade" tabindex="-1">
+                    <div class="modal-dialog modal-dialog-centered modal-lg">
+                        <div class="modal-content bg-transparent border-0 text-center">
+                            <button type="button" class="btn-close position-absolute top-0 end-0 m-3"
+                                data-bs-dismiss="modal" aria-label="Close"></button>
+                            <img id="lightboxImg" src="" alt="Large view" class="img-fluid rounded shadow-lg" />
+                            <button class="lightbox-prev" id="prevBtn"><i class="fa-solid fa-chevron-left"></i></button>
+                            <button class="lightbox-next" id="nextBtn"><i
+                                    class="fa-solid fa-chevron-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- <section id="latest-blog" class="py-5 latest-blog">
+            <div class="container">
+                <div class="text-center mb-5" data-aos="zoom-in" data-aos-duration="2000">
+                    <h2 style="color:#000;">Latest Blog</h2>
+                    <div class="underline mx-auto mt-2"></div>
+                </div>
+
+                <div id="blogCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="2000">
+                    <div class="carousel-inner">
+
+                        
+                        <div class="carousel-item active">
+                            <div class="row justify-content-center g-4">
+                                <div class="col-md-4">
+                                    <div class="blog-card shadow-sm">
+                                        <img src="./images/closeup-shot-ongoing-construction-with-tracks-bulldozer-abandoned-land (1).jpg"
+                                            alt="Excavation Work" class="img-fluid rounded-top">
+                                        <div class="p-4">
+                                            <p class="blog-date"><i class="fa-solid fa-calendar-days me-2"></i>24 April
+                                                2022</p>
+                                            <h5 class="fw-bold">Everything about excavation work</h5>
+                                            <p class="text-muted">It is a long established fact that a reader will be
+                                                distracted by...</p>
+                                            <a href="#" class="btn btn-readmore">Read More</a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-4">
+                                    <div class="blog-card shadow-sm">
+                                        <img src="./images/scene-construction-site-with-equipment.jpg"
+                                            alt="Crane Lifting" class="img-fluid rounded-top">
+                                        <div class="p-4">
+                                            <p class="blog-date"><i class="fa-solid fa-calendar-days me-2"></i>27 April
+                                                2022</p>
+                                            <h5 class="fw-bold">Advantages in crane lifting services</h5>
+                                            <p class="text-muted">It is a long established fact that a reader will be
+                                                distracted by...</p>
+                                            <a href="#" class="btn btn-readmore">Read More</a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-4">
+                                    <div class="blog-card shadow-sm">
+                                        <img src="./images/steel-bar-site-construction.jpg" alt="Concrete Construction"
+                                            class="img-fluid rounded-top">
+                                        <div class="p-4">
+                                            <p class="blog-date"><i class="fa-solid fa-calendar-days me-2"></i>20 April
+                                                2022</p>
+                                            <h5 class="fw-bold">The most useful reinforced concrete for construction
+                                            </h5>
+                                            <p class="text-muted">It is a long established fact that a reader will be
+                                                distracted by...</p>
+                                            <a href="#" class="btn btn-readmore">Read More</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        
+                        <div class="carousel-item">
+                            <div class="row justify-content-center g-4">
+                                <div class="col-md-4">
+                                    <div class="blog-card shadow-sm">
+                                        <img src="./images/morpeth-bridge-new-south-wales-australia.jpg"
+                                            alt="Bridge Project" class="img-fluid rounded-top">
+                                        <div class="p-4">
+                                            <p class="blog-date"><i class="fa-solid fa-calendar-days me-2"></i>10 May
+                                                2022</p>
+                                            <h5 class="fw-bold">Innovations in modern bridge construction</h5>
+                                            <p class="text-muted">Discover how technology reshapes infrastructure...</p>
+                                            <a href="#" class="btn btn-readmore">Read More</a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-4">
+                                    <div class="blog-card shadow-sm">
+                                        <img src="./images/heavy-machinery-used-construction-industry-engineering.jpg"
+                                            alt="Road Maintenance" class="img-fluid rounded-top">
+                                        <div class="p-4">
+                                            <p class="blog-date"><i class="fa-solid fa-calendar-days me-2"></i>22 May
+                                                2022</p>
+                                            <h5 class="fw-bold">Future of sustainable road maintenance</h5>
+                                            <p class="text-muted">New techniques for eco-friendly maintenance...</p>
+                                            <a href="#" class="btn btn-readmore">Read More</a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-4">
+                                    <div class="blog-card shadow-sm">
+                                        <img src="./images/engineer-while-using-device.jpg" alt="Machinery"
+                                            class="img-fluid rounded-top">
+                                        <div class="p-4">
+                                            <p class="blog-date"><i class="fa-solid fa-calendar-days me-2"></i>28 May
+                                                2022</p>
+                                            <h5 class="fw-bold">Heavy machinery and construction safety</h5>
+                                            <p class="text-muted">Safety first: how training minimizes risks...</p>
+                                            <a href="#" class="btn btn-readmore">Read More</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    
+                    <div class="carousel-indicators mt-4">
+                        <button type="button" data-bs-target="#blogCarousel" data-bs-slide-to="0" class="active"
+                            aria-current="true"></button>
+                        <button type="button" data-bs-target="#blogCarousel" data-bs-slide-to="1"></button>
+                    </div>
+                </div>
+            </div>
+        </section> -->
+    </main>
+    <footer class="footer-section text-center text-md-start" id="footer">
+        <div class="upper-footer">
+            <div>
+                <div class="row g-0">
+                    <!-- Left Orange Section -->
+                    <div
+                        class="col-lg-4 col-md-12 left-orange d-flex flex-column justify-content-center align-items-center text-center text-white p-5">
+                        <img src="./images/nhit1.png" alt="NHIT Logo" class="footer-logo mb-3"
+                            style="max-width: 150px;">
+                        <p class="mb-3">Building sustainable infrastructure for a better tomorrow.</p>
+                        <div class="social-icons">
+                            <a href="#" class="me-2"><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href="#" class="me-2"><i class="fa-brands fa-twitter"></i></a>
+                            <a href="#" class="me-2"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        </div>
+                        <div class="mt-3">
+                            <p class="mb-1"><i class="fa-solid fa-location-dot me-2"></i>8044 Rain Blvd, Mumbai, India
+                            </p>
+                            <p class="mb-1"><i class="fa-solid fa-phone me-2"></i>+91 98765 43210</p>
+                            <p class="mb-0"><i class="fa-solid fa-envelope me-2"></i>info@nhitindia.com</p>
+                        </div>
+                    </div>
+
+                    <!-- Right White Section -->
+                    <div class="col-lg-8 col-md-12 right-white p-5">
+                        <div class="row">
+                            <!-- Services -->
+                            <div class="col-md-4 mb-4">
+                                <h5 class="fw-bold text-dark mb-3">Services</h5>
+                                <ul class="list-unstyled footer-links">
+                                    <li><a href="#">Infrastructure Projects</a></li>
+                                    <li><a href="#">Road Development</a></li>
+                                    <li><a href="#">Bridge Construction</a></li>
+                                    <li><a href="#">Asset Management</a></li>
+                                    <li><a href="#">Consultancy</a></li>
+                                </ul>
+                            </div>
+
+                            <!-- Company -->
+                            <div class="col-md-4 mb-4">
+                                <h5 class="fw-bold text-dark mb-3">Company</h5>
+                                <ul class="list-unstyled footer-links">
+                                    <li><a href="#">About Us</a></li>
+                                    <li><a href="#">Board Members</a></li>
+                                    <li><a href="#">Our Vision</a></li>
+                                    <li><a href="#">Careers</a></li>
+                                    <li><a href="#">Contact</a></li>
+                                </ul>
+                            </div>
+
+                            <!-- Contact Form -->
+                            <div class="col-md-4 mb-4">
+                                <h5 class="fw-bold text-dark mb-3">Contact Us</h5>
+                                <p class="text-muted">Send us a quick message and we’ll get back to you soon.</p>
+                                <form class="footer-form">
+                                    <div class="input-group mb-2">
+                                        <input type="email" class="form-control" placeholder="Your Email" required>
+                                        <button class="btn btn-orange" type="submit">Send</button>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Lower Footer -->
+        <div class="lower-footer text-center position-relative">
+            <div class="container position-relative">
+                <p class="footer-text mb-0">© 2025 National Highways Infra Trust.</p>
+                <button class="scroll-top" onclick="scrollToTop()">
+                    <i class="fa-solid fa-chevron-up"></i>
+                </button>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+    <script src="./script.js"></script>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const currentPage = window.location.pathname.split("/").pop();
+            const navLinks = document.querySelectorAll(".navbar-nav .nav-link");
+
+            let foundActive = false;
+
+            navLinks.forEach(link => {
+                const linkPage = link.getAttribute("href").split("/").pop();
+                if (linkPage === currentPage && currentPage !== "") {
+                    link.classList.add("active");
+                    foundActive = true;
+                }
+            });
+
+
+            if (!foundActive) {
+                document.querySelector('#aboutDropdown').classList.add("active");
+            }
+        });
+    </script>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const images = document.querySelectorAll(".gallery-img");
+            const modal = new bootstrap.Modal(document.getElementById("galleryModal"));
+            const modalImg = document.getElementById("lightboxImg");
+            const prevBtn = document.getElementById("prevBtn");
+            const nextBtn = document.getElementById("nextBtn");
+            let currentIndex = 0;
+
+            function showImage(index) {
+                modalImg.src = images[index].src;
+                currentIndex = index;
+            }
+
+            images.forEach((img, index) => {
+                img.addEventListener("click", () => {
+                    showImage(index);
+                    modal.show();
+                });
+            });
+
+            prevBtn.addEventListener("click", () => {
+                currentIndex = (currentIndex - 1 + images.length) % images.length;
+                showImage(currentIndex);
+            });
+
+            nextBtn.addEventListener("click", () => {
+                currentIndex = (currentIndex + 1) % images.length;
+                showImage(currentIndex);
+            });
+
+            document.addEventListener("keydown", (e) => {
+                if (e.key === "ArrowLeft") prevBtn.click();
+                if (e.key === "ArrowRight") nextBtn.click();
+            });
+        });
+    </script>
+
+</body>
+
+</html>
