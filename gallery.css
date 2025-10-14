@@ -272,6 +272,48 @@ body {
     overflow: hidden;
 }
 
+/* .btn-close {
+    filter: brightness(0) invert(0);
+    opacity: 0.9;
+}
+
+.btn-close:hover {
+    opacity: 1;
+    transform: scale(1.1);
+} */
+
+.custom-close-btn {
+    width: 35px;
+    height: 35px;
+    background-color: #0d6efd;
+    /* Bootstrap primary blue */
+    border-radius: 50%;
+    opacity: 1;
+    background-image: none;
+    /* remove default icon */
+    position: relative;
+}
+
+.custom-close-btn::before {
+    content: "×";
+    color: #fff;
+    font-size: 20px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -52%);
+    line-height: 1;
+}
+
+.custom-close-btn:hover {
+    background-color: #0b5ed7;
+    /* darker blue on hover */
+    transform: scale(1.05);
+    transition: all 0.2s ease;
+}
+
+
+
 
 
 /* blog-carousel-section */
