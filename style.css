@@ -191,10 +191,72 @@ body {
     color: #fff;
 }
 
+/* Remove fixed width */
 .service-item-text {
-    width: 400px;
     text-align: justify;
+    width: 100%;
+    max-width: 100%;
+    word-wrap: break-word;
 }
+
+/* Fix layout for smaller devices */
+@media (max-width: 991px) {
+    .service-item {
+        flex-direction: row;
+        align-items: flex-start;
+    }
+
+    .service-item-text {
+        font-size: 0.95rem;
+    }
+}
+
+@media (max-width: 767px) {
+    .service-item {
+        flex-direction: row;
+        align-items: center;
+        text-align: left;
+    }
+
+    .service-item-text {
+        max-width: 100%;
+        width: auto;
+    }
+}
+
+@media (max-width: 565px) {
+    .service-item {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .service-item-text {
+        width: 100%;
+        max-width: 100%;
+        text-align: center;
+        margin-top: 10px;
+    }
+
+    .our-services .service-icon {
+        margin-bottom: 10px;
+    }
+}
+
+@media (max-width: 400px) {
+    .service-item-text {
+        font-size: 0.9rem;
+        padding: 0 10px;
+    }
+}
+
+@media (max-width: 320px) {
+    .service-item-text {
+        font-size: 0.85rem;
+        padding: 0 8px;
+    }
+}
+
 
 /* Gallery-section */
 

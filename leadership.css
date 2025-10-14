@@ -1,0 +1,437 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+}
+
+.navbar {
+    padding: 15px 0;
+    background-color: #fff;
+}
+
+.navbar-brand img {
+    height: 60px;
+}
+
+.navbar-nav .nav-link {
+    position: relative;
+    color: #0d6efd !important;
+    margin: 0 12px;
+    font-weight: 500;
+    text-transform: uppercase;
+    transition: color 0.3s ease;
+}
+
+.navbar-nav .nav-link::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background: #0edd1f;
+    transition: width 0.3s ease;
+}
+
+/* Hover Animation */
+.navbar-nav .nav-link:hover::before {
+    width: 100%;
+}
+
+/* Active (current page) underline always visible */
+.navbar-nav .nav-link.active::before {
+    width: 100%;
+}
+
+/* Active text color */
+.navbar-nav .nav-link.active {
+    color: #0d6efd !important;
+}
+
+/* Remove focus/outline */
+.navbar .nav-link:focus,
+.navbar .nav-link:active {
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+/* Dropdown caret */
+.navbar .dropdown-toggle::after {
+    border: none;
+}
+
+/* -----------------------------
+   BANNER SECTION STYLING
+------------------------------ */
+.banner-section {
+    position: relative;
+    width: 100%;
+    min-height: 90vh;
+    background: url('./images/camera-computer-group-portrait-asian.jpg') no-repeat center center/cover;
+    background-attachment: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+}
+
+/* Overlay for better text readability */
+.banner-section::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.45);
+    z-index: 1;
+}
+
+/* Heading style */
+.banner-heading {
+    position: relative;
+    z-index: 2;
+    font-weight: 400;
+    font-family: "Poppins", sans-serif;
+    letter-spacing: 6px;
+    color: rgba(245, 242, 242, 0.945);
+    transform: translateY(50px);
+    /* text-transform: uppercase; */
+}
+
+/* -----------------------------
+   RESPONSIVENESS
+------------------------------ */
+@media (max-width: 991px) {
+    .banner-heading {
+        font-size: 2.5rem;
+    }
+}
+
+@media (max-width: 767px) {
+    .banner-section {
+        min-height: 50vh;
+    }
+
+    .banner-heading {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 565px) {
+    .banner-heading {
+        font-size: 1.8rem;
+    }
+}
+
+@media (max-width: 400px) {
+    .banner-section {
+        min-height: 45vh;
+    }
+
+    .banner-heading {
+        font-size: 1.5rem;
+    }
+}
+
+@media (max-width: 320px) {
+    .banner-heading {
+        font-size: 1.3rem;
+    }
+}
+
+/* board-members-section */
+
+.section-title {
+    font-size: 2.6rem;
+    margin-bottom: 50px;
+    font-weight: 400;
+    font-family: "Poppins", sans-serif;
+    letter-spacing: 6px;
+}
+
+.board-directors {
+    color: #000;
+    font-size: 1.9rem;
+    font-weight: 600;
+    margin-bottom: 4px;
+    font-family: "Poppins", sans-serif;
+}
+
+/* small underline */
+.board-directors .underline {
+    width: 60px;
+    height: 3px;
+    background: #f39c12;
+    margin-bottom: 20px;
+    border-radius: 2px;
+}
+
+/* Card base */
+.director-card {
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+    transition: transform .25s ease, box-shadow .25s ease;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+/* image area */
+.director-img {
+    position: relative;
+    overflow: hidden;
+}
+
+.director-img img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    display: block;
+    transition: transform .35s ease;
+}
+
+/* overlay (hidden by default) */
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(255, 255, 255, 0.88);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity .25s ease;
+}
+
+.overlay a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: #0077b5;
+    color: #fff;
+    font-size: 18px;
+    text-decoration: none;
+}
+
+/* info footer */
+.director-info {
+    background: #0b1420;
+    /* blackish */
+    padding: 12px;
+    text-align: left;
+    margin-top: auto;
+}
+
+.director-info h5 {
+    color: #f39c12;
+    /* orange */
+    font-size: 0.98rem;
+    margin: 0 0 4px;
+    font-weight: 600;
+}
+
+.director-info p {
+    color: #fff;
+    font-size: 0.82rem;
+    margin: 0;
+}
+
+/* Hover interactions */
+.director-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+}
+
+.director-card:hover img {
+    transform: scale(1.05);
+}
+
+.director-card:hover .overlay {
+    opacity: 1;
+}
+
+/* Carousel indicators (round and visible) */
+.carousel-indicators {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    transform: translateY(50px);
+}
+
+.carousel-indicators [data-bs-target] {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #d7e3f2;
+    border: 1px solid #0a4ba0;
+    opacity: 1;
+}
+
+.carousel-indicators .active {
+    background: #0a4ba0;
+    transform: scale(1.2);
+}
+
+/* Responsive sizes */
+@media (max-width: 991px) {
+    .director-img img {
+        height: 260px;
+    }
+}
+
+@media (max-width: 767px) {
+    .director-img img {
+        height: 220px;
+    }
+}
+
+@media (max-width: 576px) {
+    .director-img img {
+        height: 200px;
+    }
+
+    .director-info h5 {
+        text-align: center;
+    }
+
+    .director-info p {
+        text-align: center;
+    }
+}
+
+/* footer-section */
+
+/* footer-section */
+
+/* ===== UPPER FOOTER ===== */
+.upper-footer {
+    background: #fff;
+}
+
+.left-orange {
+    background-color: #f57c00;
+    color: #fff;
+}
+
+.left-orange .social-icons a {
+    color: #fff;
+    font-size: 18px;
+    display: inline-block;
+    transition: all 0.3s ease;
+}
+
+.left-orange .social-icons a:hover {
+    color: #000;
+}
+
+.footer-links a {
+    color: #333;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    display: block;
+    margin-bottom: 6px;
+}
+
+.footer-links a:hover {
+    color: #f57c00;
+    padding-left: 4px;
+}
+
+.btn-orange {
+    background-color: #f57c00;
+    color: #fff;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.btn-orange:hover {
+    background-color: #ef6c00;
+}
+
+/* ===== LOWER FOOTER ===== */
+.lower-footer {
+    background: #0d47a1;
+    color: #fff;
+    padding: 10px 0;
+    position: relative;
+}
+
+.footer-text {
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+/* Scroll-to-top Button */
+.scroll-top {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: #f57c00;
+    color: #fff;
+    border: none;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background 0.3s ease-in-out;
+}
+
+.scroll-top:hover {
+    background: #ef6c00;
+}
+
+.scroll-top i {
+    font-size: 16px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 991px) {
+    .left-orange {
+        padding: 30px 20px;
+    }
+
+    .right-white {
+        padding: 30px 20px;
+    }
+
+    .scroll-top {
+        right: 10px;
+    }
+}
+
+/* media-queries */
+@media screen and (max-width: 1199px) {}
+
+@media screen and (max-width: 991px) {}
+
+@media screen and (max-width: 767px) {}
+
+@media screen and (max-width: 565px) {}
+
+@media screen and (max-width: 400px) {
+    .section-title {
+        font-size: 1.6rem;
+    }
+}
+
+@media screen and (max-width: 320px) {
+    .section-title {
+        font-size: 1.6rem;
+    }
+}
