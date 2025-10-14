@@ -73,7 +73,7 @@ body {
 .banner-section {
     position: relative;
     width: 100%;
-    min-height: 90vh;
+    min-height: 40vh;
     background: url('./images/road-no-3-top-mountains-with-green-jungle-nan-province-thailand\ \(1\).jpg') no-repeat center center/cover;
     background-attachment: fixed;
     display: flex;

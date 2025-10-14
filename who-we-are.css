@@ -73,7 +73,7 @@ body {
 .banner-section {
     position: relative;
     width: 100%;
-    min-height: 90vh;
+    min-height: 40vh;
     background: url('./images/view-heavy-machinery-used-construction-industry.jpg') no-repeat center center/cover;
     background-attachment: fixed;
     display: flex;
@@ -123,7 +123,7 @@ body {
 
 .who-we-are .who-image {
     max-width: 100%;
-    height: 700px;
+    height: 600px;
     object-fit: cover;
     border-radius: 15px;
 }

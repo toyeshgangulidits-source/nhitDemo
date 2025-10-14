@@ -73,7 +73,7 @@ body {
 .banner-section {
     position: relative;
     width: 100%;
-    min-height: 90vh;
+    min-height: 40vh;
     background: url('./images/tourist-is-holding-through-binoculars-sunny-cloudy-sky-from-mountain-top.jpg') no-repeat center center/cover;
     background-attachment: fixed;
     display: flex;
